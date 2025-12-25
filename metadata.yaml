@@ -1,0 +1,9 @@
+- name: 약
+  file: 약.jpeg
+  description: 약
+- name: 두려움
+  file: 두려움.jpeg
+  description: 두려움
+- name: 요새
+  file: 요새.jpeg
+  description: 요새
